@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f1e9">
+  <title>A Little World of Deb</title>
+  <meta name="description" content="A little birthday universe made especially for Debarghya.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="progress-bar" id="progressBar"></div>
+
+  <header class="navbar">
+    <a href="#home" class="brand">a little world <span>of deb.</span></a>
+    <nav>
+      <a href="#collections">His world</a>
+      <a href="#about">The person</a>
+      <a href="#us">Our little lore</a>
+      <a href="#letter">The letter</a>
+    </nav>
+    <button class="music-button" id="musicButton">
+      <span class="music-dot"></span>
+      <span id="musicText">Play our song</span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-decoration hero-circle"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> A SPECIAL DAY FOR A SPECIAL HUMAN</p>
+        <p class="hero-date">A celebration of you · 22</p>
+        <h1>Dear <em>Debarghya,</em><br>this one's all about you.</h1>
+        <p class="hero-description">
+          A little corner of the internet, made with love,
+          for all the things that make you wonderfully you.
+        </p>
+        <a href="#collections" class="primary-button">
+          Come on in <span>↗</span>
+        </a>
+        <div class="hero-bottom">
+          <span>MADE ESPECIALLY FOR YOU</span>
+          <span>01 — A LITTLE WORLD</span>
+        </div>
+      </div>
+      <div class="hero-side-note">the world looks a little lovelier with you in it.</div>
+    </section>
+
+    <!-- INTRO -->
+    <section class="intro section-padding">
+      <p class="eyebrow">A NOTE BEFORE WE BEGIN</p>
+      <h2>Twenty-two looks<br><em>beautiful on you.</em></h2>
+      <p class="intro-text">
+        This isn't a list of birthday wishes. It's a small collection
+        of all the things you love, all the things you are, and all
+        the little details that make you my favourite person.
+      </p>
+      <span class="little-star">✳</span>
+    </section>
+
+    <!-- INTEREST COLLECTIONS -->
+    <section class="collections section-padding" id="collections">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">THE DEBARghya EDITION · VOL. 01</p>
+          <h2>Things that make<br><em>your world.</em></h2>
+        </div>
+        <p class="heading-side">Six little collections.<br>One very special person.</p>
+      </div>
+
+      <div class="collection-grid">
+
+        <article class="collection-card coffee-card">
+          <div class="card-top"><span>01 / THE EVERYDAY</span><span>☕</span></div>
+          <div class="card-symbol coffee-symbol">coffee<br><i>& slow mornings.</i></div>
+          <div class="card-bottom">
+            <h3>The Coffee Diaries</h3>
+            <p>Good coffee, even better desserts. Tiramisu, cheesecake and all the little things that make a day better.</p>
+            <button class="text-button" data-modal="coffee">Explore this little world ↗</button>
+          </div>
+        </article>
+
+        <article class="collection-card sky-card">
+          <div class="card-top"><span>02 / THE OUTDOORS</span><span>☁</span></div>
+          <div class="card-symbol sky-symbol">somewhere<br><i>under the sky.</i></div>
+          <div class="card-bottom">
+            <h3>A Sky Full of Dreams</h3>
+            <p>Sunsets that last a little longer, mountains that feel like home and skies worth looking up for.</p>
+            <button class="text-button" data-modal="sky">Explore this little world ↗</button>
+          </div>
+        </article>
+
+        <article class="collection-card gym-card">
+          <div class="card-top"><span>03 / THE DISCIPLINE</span><span>↗</span></div>
+          <div class="card-symbol gym-symbol">stronger<br><i>every single day.</i></div>
+          <div class="card-bottom">
+            <h3>The Strong One</h3>
+            <p>For the ambition, the discipline, the gym sessions and every dream you're quietly working towards.</p>
+            <button class="text-button" data-modal="gym">Explore this little world ↗</button>
+          </div>
+        </article>
+
+        <article class="collection-card artist-card">
+          <div class="card-top"><span>04 / THE CREATIVE SOUL</span><span>✳</span></div>
+          <div class="card-symbol artist-symbol">made of<br><i>little wonders.</i></div>
+          <div class="card-bottom">
+            <h3>The Artist in You</h3>
+            <p>Your voice, your words, your cooking and the beautiful bouquets you make. You create beauty in so many ways.</p>
+            <button class="text-button" data-modal="artist">Explore this little world ↗</button>
+          </div>
+        </article>
+
+        <article class="collection-card cinema-card">
+          <div class="card-top"><span>05 / THE SCREEN</span><span>✦</span></div>
+          <div class="card-symbol cinema-symbol">picture<br><i>perfect.</i></div>
+          <div class="card-bottom">
+            <h3>His Cinema Club</h3>
+            <p>OK Jaanu, Shraddha Kapoor and the kind of cinema that stays with you long after the credits roll.</p>
+            <button class="text-button" data-modal="cinema">Explore this little world ↗</button>
+          </div>
+        </article>
+
+        <article class="collection-card food-card">
+          <div class="card-top"><span>06 / THE COMFORTS</span><span>♡</span></div>
+          <div class="card-symbol food-symbol">one more<br><i>bite, please.</i></div>
+          <div class="card-bottom">
+            <h3>The Comfort Menu</h3>
+            <p>Burgers, Diet Coke, Belgian Waffle, Burger King and the wonderful food you make yourself.</p>
+            <button class="text-button" data-modal="food">Explore this little world ↗</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- MODAL -->
+    <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+      <div class="modal-box">
+        <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+        <p class="eyebrow" id="modalEyebrow">A LITTLE COLLECTION</p>
+        <h2 id="modalTitle"></h2>
+        <div class="modal-divider"></div>
+        <p id="modalText"></p>
+        <p class="modal-footnote">A few of your favourite things. All in one place.</p>
+      </div>
+    </div>
+
+    <!-- PERSONALITY -->
+    <section class="about section-padding" id="about">
+      <div class="about-label">
+        <p class="eyebrow">NOT JUST THE THINGS YOU LOVE</p>
+        <span>07 / THE PERSON</span>
+      </div>
+      <div class="about-content">
+        <h2>But perhaps,<br><em>my favourite part is you.</em></h2>
+        <p class="about-lead">
+          There are so many things I could say about you.
+          But here's a little reminder of the person you are.
+        </p>
+        <div class="qualities-grid">
+          <div class="quality">
+            <span>01</span>
+            <h3>Empathetic.</h3>
+            <p>You understand feelings in a way that makes people feel seen.</p>
+          </div>
+          <div class="quality">
+            <span>02</span>
+            <h3>Kind.</h3>
+            <p>You choose goodness even when life doesn't always make it easy.</p>
+          </div>
+          <div class="quality">
+            <span>03</span>
+            <h3>Talented.</h3>
+            <p>There are so many things you do beautifully, often without realising it.</p>
+          </div>
+          <div class="quality">
+            <span>04</span>
+            <h3>Ambitious.</h3>
+            <p>You have so much potential, and I hope you never stop believing in it.</p>
+          </div>
+          <div class="quality">
+            <span>05</span>
+            <h3>Loving.</h3>
+            <p>You make love feel like something gentle, patient and safe.</p>
+          </div>
+          <div class="quality">
+            <span>06</span>
+            <h3>Entirely you.</h3>
+            <p>And that, Deb, is something I wouldn't change for anything.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OUR MEMORIES -->
+    <section class="our-story section-padding" id="us">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A CHAPTER OF OUR OWN</p>
+          <h2>Our little <em>lore.</em></h2>
+        </div>
+        <p class="heading-side">Some ordinary places<br>that became special.</p>
+      </div>
+
+      <div class="story-panel">
+        <div class="story-number">01</div>
+        <div>
+          <p class="story-tag">THE CLASSICS</p>
+          <h3>Burger King dates.</h3>
+          <p>Because sometimes happiness is just a burger, a Diet Coke and the right person sitting across the table.</p>
+        </div>
+        <span class="story-mark">♡</span>
+      </div>
+
+      <div class="story-panel">
+        <div class="story-number">02</div>
+        <div>
+          <p class="story-tag">SOMETHING SWEET</p>
+          <h3>Belgian Waffle runs.</h3>
+          <p>A little dessert, a little conversation and another memory to keep.</p>
+        </div>
+        <span class="story-mark">✳</span>
+      </div>
+
+      <div class="story-panel">
+        <div class="story-number">03</div>
+        <div>
+          <p class="story-tag">THE LITTLE THINGS</p>
+          <h3>All the in-betweens.</h3>
+          <p>The conversations, the laughter, the moments that probably didn't look like much to anyone else.</p>
+        </div>
+        <span class="story-mark">∞</span>
+      </div>
+
+      <div class="story-note">
+        <p>Four months of knowing you.</p>
+        <h3>And so many more chapters<br>to look forward to.</h3>
+      </div>
+    </section>
+
+    <!-- BIRTHDAY WISH -->
+    <section class="birthday-wish">
+      <div class="wish-inner">
+        <p class="eyebrow">AND BEFORE YOU GO...</p>
+        <span class="wish-star">✳</span>
+        <h2>May life be<br><em>gentle with you.</em></h2>
+        <p>
+          May you find reasons to smile on the ordinary days,
+          courage on the difficult ones, and happiness in all
+          the little things you sometimes overlook.
+        </p>
+        <p class="wish-signature">You deserve all of it, Deb. All of it.</p>
+      </div>
+    </section>
+
+    <!-- LETTER -->
+    <section class="letter-section section-padding" id="letter">
+      <p class="eyebrow">SOMETHING I REALLY WANT YOU TO READ</p>
+      <div class="letter-intro">
+        <span class="letter-icon">✉</span>
+        <h2>A letter,<br><em>just for you.</em></h2>
+        <p>Some things are easier to write when they're coming straight from the heart.</p>
+        <button class="primary-button" id="openLetter">
+          Open your letter <span>↗</span>
+        </button>
+      </div>
+
+      <div class="letter-paper" id="letterPaper" aria-hidden="true">
+        <div class="letter-paper-top">
+          <span>A PERSONAL NOTE</span>
+          <span>22 · WITH LOVE</span>
+        </div>
+        <div class="letter-body">
+          <h2>Happy Birthday Deb<span class="heart">♡</span></h2>
+
+          <p>22 years of being you, of living life and navigating it through all that came in it.</p>
+
+          <p>Baby, I want you to know that you should be very proud of yourself for making it through everything that could have possibly gone wrong, for being kind and empathetic even when the world wanted you to be otherwise, for holding so much ambition and strength in you.</p>
+
+          <p>I wish on this birthday, you start to love yourself a bit more, you start to realise that you have given ample reasons to the people around you to admire you, be thankful to you and look up to you.</p>
+
+          <p>Debarghya, out of these 4 months that I have genuinely known you, I can whole heartedly claim you to be the most wholesome human being I have come across, not because I love you, but because your good will stands out so very perfectly.</p>
+
+          <p>I want you to understand that you dont have to do everything in life alone, you dont have to come across as a very strong person always - you deserve to be taken care of and to be loved,</p>
+
+          <p>Now coming to where, I, finally had to take a decision, and finally settled things between us, I WILL FOREVER BE GRATEFUL TO YOU - to be so patient and loving and trust me that was the best decision I have taken in my life as of now.</p>
+
+          <p>You know I believe that, we often forget how difficult it is to love someone else, to take care of their needs, to put someone before you - To be able to deliver such amount of love , you also need to have it within you.</p>
+
+          <p>Debarghya, thank you so much for making me feel that, for making me feel love in the most beautiful ways possible, for making me hope for things I probably would have never allowed myself to even think of, for being the most wonderful boyfriend.</p>
+
+          <p>I genuinely apologise to you if I have ever wronged you in any way - knowingly or unknowingly.</p>
+
+          <p>Please know, that I am completely and utterly in love with you- I respect you, admire you and look up to you in all ways possible.</p>
+
+          <p>No matter what comes between us, I promise to hold your hand throughout, and I promise to love you till the end of time.</p>
+
+          <p>Even if things dont workout between us, which I will assure it always does, I promise - I would love to be with you as a friend, as an aquaintance, because I believe you are one of the most purest soul I have ever come across.</p>
+
+          <p>My love, please please please remember that you deserve all the happiness in the world, and you are the CUTEST, MOST HANDSOME, BOY EVER (doe eyes glittery looking up)!</p>
+
+          <p>May god bless you, may the next year bring you everything that you have ever dreamt of, may you never fall short of the motivation in your life to achieve every dream of yours, may life be kinder to you and may 22 bring you more luck,life and love!</p>
+
+          <div class="letter-ending">
+            <span>With all my love,</span>
+            <span class="ending-heart">♡</span>
+          </div>
+        </div>
+        <button class="close-letter" id="closeLetter">Close letter ↑</button>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <footer class="footer">
+      <div class="footer-content">
+        <p class="eyebrow">THAT'S A WRAP</p>
+        <h2>Happy 22nd,<br><em>my favourite human.</em></h2>
+        <p>Here's to everything you've been, everything you are, and everything you're yet to become.</p>
+        <span class="footer-heart">♡</span>
+        <div class="footer-bottom">
+          <span>MADE WITH LOVE, JUST FOR DEB.</span>
+          <a href="#home">BACK TO THE TOP ↑</a>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
